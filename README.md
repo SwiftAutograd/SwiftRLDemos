@@ -1,8 +1,8 @@
 # SwiftRL Demos
 
-Playable iOS/macOS demo apps showcasing [SwiftRL](https://github.com/SwiftAutograd/SwiftRL) — on-device reinforcement learning in pure Swift.
+Playable iOS/macOS demo apps showcasing [SwiftRL](https://github.com/SwiftAutograd/SwiftRL) - on-device reinforcement learning in pure Swift.
 
-Each demo trains an RL agent **live on your device**. No pre-trained models, no server — watch the agent learn from scratch in real-time.
+Each demo trains an RL agent **live on your device**. No pre-trained models, no server - watch the agent learn from scratch in real-time.
 
 ## Status
 
@@ -63,7 +63,7 @@ Two RL agents play against each other, both improving through self-play. Then yo
 
 ### Blackjack
 
-The simplest demo — an RL agent learns optimal blackjack strategy in seconds.
+The simplest demo - an RL agent learns optimal blackjack strategy in seconds.
 
 | Detail | Value |
 |---|---|
@@ -82,8 +82,8 @@ The simplest demo — an RL agent learns optimal blackjack strategy in seconds.
 SwiftRLDemos/
 ├── SwiftRLDemos.xcodeproj
 ├── Shared/
-│   ├── SwiftGrad/         — Autograd engine (SPM dependency)
-│   └── SwiftRL/           — RL algorithms (SPM dependency)
+│   ├── SwiftGrad/         - Autograd engine (SPM dependency)
+│   └── SwiftRL/           - RL algorithms (SPM dependency)
 ├── Snake/
 │   ├── SnakeEnvironment.swift
 │   ├── SnakeView.swift
@@ -113,11 +113,11 @@ SwiftRLDemos/
 
 Every demo follows the same pattern:
 
-1. **Environment** — Pure Swift implementation of the game rules, conforming to SwiftRL's `Environment` protocol
-2. **Trainer** — Configures the RL algorithm, manages the training loop, publishes progress via `@Observable`
-3. **View** — SwiftUI view that visualizes the game state, training progress, and lets you interact with the trained agent
+1. **Environment** - Pure Swift implementation of the game rules, conforming to SwiftRL's `Environment` protocol
+2. **Trainer** - Configures the RL algorithm, manages the training loop, publishes progress via `@Observable`
+3. **View** - SwiftUI view that visualizes the game state, training progress, and lets you interact with the trained agent
 
-The training happens on a background thread. The UI updates in real-time. No pre-computation, no saved weights — everything trains from scratch each time you tap "Train."
+The training happens on a background thread. The UI updates in real-time. No pre-computation, no saved weights - everything trains from scratch each time you tap "Train."
 
 ## Part of the SwiftAutograd Organization
 
@@ -129,4 +129,4 @@ The training happens on a background thread. The UI updates in real-time. No pre
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).
